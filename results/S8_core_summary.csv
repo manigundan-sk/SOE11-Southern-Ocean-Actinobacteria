@@ -1,0 +1,17 @@
+"threshold","depth","core_ASVs","actino_core_ASVs","actino_share_ASVs","core_RA","actino_core_RA","actino_share_RA","core_phyla"
+">=70%","Surface",18,6,33.3333333333333,57.8995787120626,24.5378729258017,42.3800543486331,"Actinobacteriota 6; Proteobacteria 12"
+">=70%","DCM",12,4,33.3333333333333,46.0248473905941,11.5763906800791,25.1524803153284,"Actinobacteriota 4; Proteobacteria 8"
+">=70%","200 m",11,5,45.4545454545455,30.1685151749635,17.7624451895796,58.877425973952,"Actinobacteriota 5; Proteobacteria 6"
+">=70%","Shared by all three depths",10,4,40,NA,NA,NA,NA
+">=80%","Surface",11,4,36.3636363636364,52.6390680079099,21.4964319491015,40.8374098604317,"Actinobacteriota 4; Proteobacteria 7"
+">=80%","DCM",7,2,28.5714285714286,37.4877482589631,10.6194652222509,28.3278289986698,"Actinobacteriota 2; Proteobacteria 5"
+">=80%","200 m",8,4,50,23.9785916946092,15.6465480182272,65.2521558292547,"Actinobacteriota 4; Proteobacteria 4"
+">=80%","Shared by all three depths",6,2,33.3333333333333,NA,NA,NA,NA
+">=90%","Surface",5,3,60,37.6829163442524,19.6582409079185,52.1675146592439,"Actinobacteriota 3; Proteobacteria 2"
+">=90%","DCM",6,2,33.3333333333333,31.1305992605967,10.6194652222509,34.1126270437473,"Actinobacteriota 2; Proteobacteria 4"
+">=90%","200 m",3,3,100,12.1881179606225,12.1881179606225,100,"Actinobacteriota 3"
+">=90%","Shared by all three depths",2,2,100,NA,NA,NA,NA
+">=100%","Surface",2,2,100,17.6996818846187,17.6996818846187,100,"Actinobacteriota 2"
+">=100%","DCM",4,2,50,19.6294385693406,10.6194652222509,54.0996890193159,"Actinobacteriota 2; Proteobacteria 2"
+">=100%","200 m",2,2,100,8.00833978161809,8.00833978161809,100,"Actinobacteriota 2"
+">=100%","Shared by all three depths",2,2,100,NA,NA,NA,NA

@@ -1,0 +1,15 @@
+"distance","model","pseudo_F","R2","df","p","p_BH"
+"Bray-Curtis","Depth only (unrestricted permutations)",1.19113843081728,0.0810787017239355,"2,27",0.216,NA
+"Bray-Curtis","Depth | Station (permutations within station)",1.53091096994546,0.0810787017239355,"2,18",0.015,NA
+"Bray-Curtis","Depth | Station + library type",1.71496440206047,0.0780315933665341,"2,17",0.0022,NA
+"Bray-Curtis","Station (unrestricted)",1.76219395003156,0.442271558453889,"9,20",0.001,NA
+"Bray-Curtis","Pairwise Surface vs DCM | Station",1.48371783603759,0.045785080914897,"1,9",0.041015625,0.07421875
+"Bray-Curtis","Pairwise Surface vs 200 m | Station",1.57121791059824,0.0719592029886429,"1,9",0.0625,0.07421875
+"Bray-Curtis","Pairwise DCM vs 200 m | Station",1.52090859910892,0.0673949579543487,"1,9",0.07421875,0.07421875
+"Jaccard","Depth only (unrestricted permutations)",1.07613954813631,0.0738288450506707,"2,27",0.3036,NA
+"Jaccard","Depth | Station (permutations within station)",1.48248119870872,0.0738288450506705,"2,18",0.0024,NA
+"Jaccard","Depth | Station + library type",1.56889746932923,0.0730644567466117,"2,17",8e-04,NA
+"Jaccard","Station (unrestricted)",2.03460980817283,0.477963375967176,"9,20",0.001,NA
+"Jaccard","Pairwise Surface vs DCM | Station",1.69581317255806,0.0535223756674376,"1,9",0.00390625,0.01171875
+"Jaccard","Pairwise Surface vs 200 m | Station",1.54596737237844,0.0632643659535455,"1,9",0.04296875,0.064453125
+"Jaccard","Pairwise DCM vs 200 m | Station",1.26513291774743,0.0524987050353773,"1,9",0.119140625,0.119140625

@@ -1,0 +1,8 @@
+"set","ASVs","actino_ASVs","actino_pct"
+"Surface only",33,3,9.09090909090909
+"DCM only",37,0,0
+"200 m only",287,25,8.71080139372822
+"Surface & DCM only",144,18,12.5
+"Surface & 200 m only",121,34,28.099173553719
+"DCM & 200 m only",107,20,18.6915887850467
+"All three depths",235,51,21.7021276595745

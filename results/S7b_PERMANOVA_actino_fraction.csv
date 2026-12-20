@@ -1,0 +1,3 @@
+"distance","model","pseudo_F","R2","df","p","p_BH"
+"Bray-Curtis","Depth (actinobacterial fraction, proportions)",1.04992009926689,0.139063736498196,"2,13",0.3922,NA
+"Jaccard","Depth (actinobacterial fraction, median of 100 rarefactions to 922 reads)",1.30711370860213,0.167425911218453,"2,13",0.1365,NA

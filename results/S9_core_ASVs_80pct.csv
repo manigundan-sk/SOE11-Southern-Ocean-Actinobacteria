@@ -1,0 +1,27 @@
+"depth","ASV","phylum","class","order","family","genus","prevalence_n10","mean_RA","median_RA"
+"Surface","ASV1","Proteobacteria","Gammaproteobacteria","Alteromonadales","Idiomarinaceae","Idiomarina",9,9.68575358954517,6.23764078755051
+"Surface","ASV3","Actinobacteriota","Actinobacteria","PeM15","Unclassified","Unclassified",10,9.31304273063365,0.363253374602356
+"Surface","ASV5","Actinobacteriota","Actinobacteria","PeM15","Unclassified","Unclassified",10,8.38663915398505,0.320264809560657
+"Surface","ASV4","Proteobacteria","Gammaproteobacteria","Alteromonadales","Idiomarinaceae","Idiomarina",9,8.33892184678875,4.58473046169719
+"Surface","ASV2","Proteobacteria","Gammaproteobacteria","Oceanospirillales","Halomonadaceae","Halomonas",8,4.59031897515261,0.58249505631502
+"Surface","ASV6","Proteobacteria","Gammaproteobacteria","Oceanospirillales","Halomonadaceae","Halomonas",8,3.7017453357407,0.59109276932336
+"Surface","ASV7","Proteobacteria","Gammaproteobacteria","Oceanospirillales","Alcanivoracaceae1","Alcanivorax",8,2.47356203249936,1.91943942911186
+"Surface","ASV9","Proteobacteria","Gammaproteobacteria","Oceanospirillales","Alcanivoracaceae1","Alcanivorax",8,2.16146505029662,1.56048491101367
+"Surface","ASV13","Actinobacteriota","Actinobacteria","Propionibacteriales","Nocardioidaceae","Unclassified",9,1.9585590232998,0.556701917290001
+"Surface","ASV12","Actinobacteriota","Actinobacteria","Propionibacteriales","Nocardioidaceae","Unclassified",8,1.83819104118304,0.524460493508726
+"Surface","ASV44","Proteobacteria","Alphaproteobacteria","SAR11 clade","Clade I","Clade Ia",8,0.190869228785143,0.0300919955291892
+"DCM","ASV2","Proteobacteria","Gammaproteobacteria","Oceanospirillales","Halomonadaceae","Halomonas",9,7.99630298340641,6.41604333247356
+"DCM","ASV6","Proteobacteria","Gammaproteobacteria","Oceanospirillales","Halomonadaceae","Halomonas",8,6.35714899836644,4.63201788324305
+"DCM","ASV3","Actinobacteriota","Actinobacteria","PeM15","Unclassified","Unclassified",10,5.52317083655748,0.171954260166795
+"DCM","ASV5","Actinobacteriota","Actinobacteria","PeM15","Unclassified","Unclassified",10,5.09629438569341,0.212793396956409
+"DCM","ASV7","Proteobacteria","Gammaproteobacteria","Oceanospirillales","Alcanivoracaceae1","Alcanivorax",10,4.72057432722895,1.341243229301
+"DCM","ASV1","Proteobacteria","Gammaproteobacteria","Alteromonadales","Idiomarinaceae","Idiomarina",10,4.28939901986071,0.227839394721004
+"DCM","ASV9","Proteobacteria","Gammaproteobacteria","Oceanospirillales","Alcanivoracaceae1","Alcanivorax",9,3.50485770784971,1.04892098701745
+"200 m","ASV3","Actinobacteriota","Actinobacteria","PeM15","Unclassified","Unclassified",10,4.32593930014616,0.57819619981085
+"200 m","ASV12","Actinobacteriota","Actinobacteria","Propionibacteriales","Nocardioidaceae","Unclassified",9,4.17977817900439,0.221391109964749
+"200 m","ASV5","Actinobacteriota","Actinobacteria","PeM15","Unclassified","Unclassified",10,3.68240048147193,0.475023643710773
+"200 m","ASV13","Actinobacteriota","Actinobacteria","Propionibacteriales","Nocardioidaceae","Unclassified",8,3.45843005760468,0.234287679477259
+"200 m","ASV7","Proteobacteria","Gammaproteobacteria","Oceanospirillales","Alcanivoracaceae1","Alcanivorax",8,2.90129825466426,0.0924254148396529
+"200 m","ASV1","Proteobacteria","Gammaproteobacteria","Alteromonadales","Idiomarinaceae","Idiomarina",8,2.38543547416387,0.101023127847992
+"200 m","ASV2","Proteobacteria","Gammaproteobacteria","Oceanospirillales","Halomonadaceae","Halomonas",8,1.70234717565128,0.150459977645946
+"200 m","ASV6","Proteobacteria","Gammaproteobacteria","Oceanospirillales","Halomonadaceae","Halomonas",8,1.34296277190267,0.0988736995959073

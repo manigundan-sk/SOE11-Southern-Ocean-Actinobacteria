@@ -1,0 +1,27 @@
+"GenBank_accession","GenBank_record","Closest_type_strain","Type_strain_accession","Identity_percent","Aligned_length_bp","Species_level_98.65"
+"OP168111","Chryseoglobus indicus strain SOE11-21-PP9 16S ribosomal RNA gene, partial sequence","Microcella indica strain CTD02-10-2","NR_180771",99.9,975,TRUE
+"OP168110","Micrococcus luteus strain SOE11-21-PP15 16S ribosomal RNA gene, partial sequence","Micrococcus luteus strain NCTC 2665","NR_075062",99.8,976,TRUE
+"OP168124","Rhodococcus qingshengii strain SOE11-27-PP3 16S ribosomal RNA gene, partial sequence","Rhodococcus qingshengii strain djl-6-2","NR_115708",99.8,988,TRUE
+"OP168115","Micrococcus luteus strain SOE11-27-9 16S ribosomal RNA gene, partial sequence","Micrococcus luteus strain NCTC 2665","NR_075062",99.59,975,TRUE
+"OP168105","Brachybacterium rhamnosum strain SOE11-1-4 16S ribosomal RNA gene, partial sequence","Brachybacterium rhamnosum strain H-6S","NR_042109",99.14,1044,TRUE
+"OP186204","Rossellomorea aquimaris strain SOE11-21-PP2 16S ribosomal RNA gene, partial sequence","Rossellomorea aquimaris strain TF-12","NR_025241",97.91,1051,FALSE
+"OP168151","Fictibacillus phosphorivorans strain SOE11-25-PP16 16S ribosomal RNA gene, partial sequence","Fictibacillus phosphorivorans strain Ca7","NR_118455",99.7,1324,TRUE
+"OP168112","Rossellomorea marisflavi strain SOE11-25-PP13 16S ribosomal RNA gene, partial sequence","Rossellomorea marisflavi strain TF-11","NR_025240",100,1018,TRUE
+"OP168150","Staphylococcus borealis strain SOE11-09-PP13 16S ribosomal RNA gene, partial sequence","Staphylococcus borealis strain 51-48","NR_181247",99.93,1334,TRUE
+"OP168103","Staphylococcus hominis strain SOE11-01-PP2 16S ribosomal RNA gene, partial sequence","Staphylococcus hominis strain DM 122","NR_036956",99.7,993,TRUE
+"OP168114","Metabacillus indicus strain SOE11-25-PP28 16S ribosomal RNA gene, partial sequence","Metabacillus indicus strain Sd/3","NR_029022",99.26,941,TRUE
+"OP186205","Lacrimispora amygdalina strain SOE11-02-PP9 16S ribosomal RNA gene, partial sequence","Lacrimispora amygdalina strain BR-10","NR_115211",98.68,909,TRUE
+"OP168121","Staphylococcus epidermidis strain SOE11-03-PP3 16S ribosomal RNA gene, partial sequence","Staphylococcus epidermidis strain Fussel","NR_036904",99.69,967,TRUE
+"OP168120","Staphylococcus hominis strain SOE11-03-PP13 16S ribosomal RNA gene, partial sequence","Staphylococcus hominis strain DM 122","NR_036956",99.79,964,TRUE
+"OP168104","Salinicola socius strain SOE11-03-PP34a 16S ribosomal RNA gene, partial sequence","Salinicola salarius strain M27","NR_042490",98.7,924,TRUE
+"OP168113","Vibrio neocaledonicus strain SOE11-25-PP15 16S ribosomal RNA gene, partial sequence","Vibrio neocaledonicus strain NC470","NR_118432",99.13,922,TRUE
+"OP168109","Aureimonas altamirensis strain SOE11-21-PP14 16S ribosomal RNA gene, partial sequence","Aureimonas altamirensis strain S21B","NR_043764",99.45,910,TRUE
+"OP168108","Qipengyuania citrea strain SOE11-21-PP11 16S ribosomal RNA gene, partial sequence","Qipengyuania citrea strain RE35F/1","NR_028741",98.12,903,FALSE
+"OP168123","Qipengyuania citrea strain SOE11-21-PP16 16S ribosomal RNA gene, partial sequence","Qipengyuania citrea strain RE35F/1","NR_028741",98.42,947,FALSE
+"OP168122","Qipengyuania citrea strain SOE11-21-PP10 16S ribosomal RNA gene, partial sequence","Qipengyuania citrea strain RE35F/1","NR_028741",97.89,900,FALSE
+"OP168107","Pseudoalteromonas shioyasakiensis strain SOE11-1-7 16S ribosomal RNA gene, partial sequence","Pseudoalteromonas shioyasakiensis strain SE3","NR_125458",96.61,974,FALSE
+"OP186206","Salinicola salarius strain SOE11-2-6 16S ribosomal RNA gene, partial sequence","Salinicola salarius strain M27","NR_042490",98.95,1045,TRUE
+"OP168116","Salinicola salarius strain SOE11-3-3 16S ribosomal RNA gene, partial sequence","Salinicola salarius strain M27","NR_042490",98.97,1067,TRUE
+"OP186207","Pseudomonas putida strain SOE11-7-42 16S ribosomal RNA gene, partial sequence","Pseudomonas lactis strain DSM 29167","NR_156986",100,761,TRUE
+"OP168118","Martelella mediterranea strain SOE11-9-26 16S ribosomal RNA gene, partial sequence","Martelella mediterranea strain MACL11","NR_043068",99.69,952,TRUE
+"OP168125","Halomonas titanicae strain SOE11-9-4 16S ribosomal RNA gene, partial sequence","Vreelandella titanicae strain BH1","NR_117300",98.96,959,TRUE
