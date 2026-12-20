@@ -6,7 +6,7 @@ Code and data for the article:
 
 The repository reproduces every statistical result, Table 3, Additional file 1 Tables S5–S13 and Figures 2–6 of the article, starting from the ASV table and the isolate 16S rRNA gene sequences.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25443963.svg)](https://doi.org/10.5281/zenodo.25443963)
 
 ## Study in brief
 
